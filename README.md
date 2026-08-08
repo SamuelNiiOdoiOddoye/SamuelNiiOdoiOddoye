@@ -135,7 +135,6 @@ An AI-powered platform focused on intelligent software, automation, and producti
 
 # 📈 GitHub Stats
 
-> *(Add these after creating the README.)*
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SamuelNiiOdoiOddoye&show_icons=true&theme=tokyonight)
 
