@@ -6,7 +6,7 @@
 <h1 align="center">Hi 👋, I'm Samuel Nii Odoi Oddoye</h1>
 
 <h3 align="center">
-AI Software Engineer • Full-Stack Developer • UI/UX Designer
+Junior Software Engineer | Python | Full-Stack Development | AI-Assisted Engineering
 </h3>
 
 <p align="center">
@@ -80,18 +80,17 @@ I enjoy building products from the initial design all the way to deployment.
 # 📚 Currently Learning
 
 - TypeScript
-- FastAPI
-- Docker
+- React
+- Tailwind CSS
 - PostgreSQL
-- AWS
-- AI Engineering
-- LangChain
-- LangGraph
-- MCP
-- System Design
-- SwiftUI
+- Docker
+- Linux
+- pytest
+- CI/CD
+- AI-assisted development
 
 ---
+
 
 # 🚀 Featured Projects
 
