@@ -1,173 +1,59 @@
-- 👋 Hi, I’m @SamuelNiiOdoiOddoye
-<!-- ===================================================== -->
-<!--                Samuel's GitHub Profile                -->
-<!-- ===================================================== -->
+# Hi, I'm Samuel Nii Odoi Oddoye 👋
 
-<h1 align="center">Hi 👋, I'm Samuel Nii Odoi Oddoye</h1>
+**Junior Software Developer | Python & Django | REST APIs | PostgreSQL | Software Testing**
 
-<h3 align="center">
-Junior Software Engineer | Python | Full-Stack Development | AI-Assisted Engineering
-</h3>
+Accra, Ghana · [samuel.oddoye@icloud.com](mailto:samuel.oddoye@icloud.com) · [LinkedIn](https://www.linkedin.com/in/samuel-oddoye-a4520a1b3/)
 
-<p align="center">
-Building software that combines <b>Artificial Intelligence</b>,
-<b>Modern Engineering</b>, and <b>Great User Experiences</b>.
-</p>
+I build practical software applications, with a focus on Python/Django backend development, API integrations, data-driven workflows, and reliable application behaviour. I have contributed to a commercial e-commerce platform and developed independent projects spanning project delivery, school administration, and web applications.
 
----
+## What I work with
 
-# 🚀 About Me
+- **Languages:** Python, JavaScript, SQL fundamentals, HTML, CSS
+- **Backend:** Django, REST APIs, API integration, authentication workflows, JSON
+- **Data:** PostgreSQL, SQLite, relational database fundamentals
+- **Quality & delivery:** debugging, manual feature testing, automated testing fundamentals, Postman, Git, GitHub, CI workflows
+- **Other experience:** Microsoft Excel reporting, Figma, Python/Tkinter
+- **Currently developing:** React, Tailwind CSS, TypeScript; Flutter/Dart exposure
 
-I'm a software developer from **Ghana 🇬🇭** passionate about building software that solves real-world problems.
+## Featured projects
 
-I'm currently focused on becoming an **AI Software Engineer** while developing expertise in:
+### [Telix ShipShield](https://github.com/SamuelNiiOdoiOddoye/Telix-Shipshield)
+A Django and PostgreSQL project execution and delivery platform for structuring plans, tracking tasks and risks, recording evidence, and inspecting GitHub repositories.
 
-- 🤖 Artificial Intelligence
-- 💻 Full-Stack Development
-- 🏗 Software Architecture
-- 🎨 UI/UX Design
-- ☁️ Cloud Engineering
+- Live MVP: https://telix-shipshield.onrender.com
+- Focus: Django, PostgreSQL, GitHub integration, testing, CI and delivery workflows.
 
-I enjoy building products from the initial design all the way to deployment.
+### [Telix School Management System (TSMS)](https://github.com/SamuelNiiOdoiOddoye/-TSMS-Telix_School_Management_System_New)
+A Python/Tkinter desktop application for school administration, with role-aware access to student, teacher, academic, attendance, and finance workflows.
 
----
+- Focus: Python, Tkinter, modular application structure, local data management, role-based permissions and testing.
 
-# 💼 Current Focus
+### [Gist](https://github.com/SamuelNiiOdoiOddoye/Gist)
+A Django-powered writing and discussion application focused on sharing short posts and thoughtful conversations.
 
-- 🔭 Building portfolio-quality software
-- 🌱 Learning AI Engineering
-- 🌱 Learning Cloud Engineering
-- 🌱 Learning Software Architecture
-- 🎯 Working toward becoming a Software Architect
-- 🚀 Building future products under **Telix**
+- Focus: Django, custom user model, authentication, CRUD workflows, comments and relational data modelling.
 
----
+### [iTelix Device Store](https://github.com/SamuelNiiOdoiOddoye)
+A frontend practice project exploring responsive e-commerce presentation and user interface implementation.
 
-# 🛠 Tech Stack
+## Professional experience
 
-## Languages
+- **HoodVendor — Software Development Intern** | May 2023–Present  
+  Contribute to a confidential commercial multi-vendor e-commerce platform, working on application features, API integrations, authentication workflows, debugging, testing and operational reporting.
+- **Pinnacle Life Insurance — National Service, Underwriting & Claims** | 24 Nov 2025–30 Oct 2026  
+  Supported proposal validation, policy changes, claims processing, documentation, audit batches and Excel reporting.
+- **PrimeUniverse Store — Marketing Intern** | Feb 2022–Nov 2024
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## Education
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**University of Ghana** — BSc Mathematical Sciences *(studies in progress)*
 
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge)
+## Connect
 
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+- Email: [samuel.oddoye@icloud.com](mailto:samuel.oddoye@icloud.com)
+- LinkedIn: [Samuel Nii Odoi Oddoye](https://www.linkedin.com/in/samuel-oddoye-a4520a1b3/)
+- GitHub: [@SamuelNiiOdoiOddoye](https://github.com/SamuelNiiOdoiOddoye)
 
 ---
 
-## Frameworks & Tools
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react)
-
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma)
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
-
----
-
-# 📚 Currently Learning
-
-- TypeScript
-- React
-- Tailwind CSS
-- PostgreSQL
-- Docker
-- Linux
-- pytest
-- CI/CD
-- AI-assisted development
-
----
-
-
-# 🚀 Featured Projects
-
-### 📚 School Management System
-
-Python desktop application for managing:
-
-- Students
-- Teachers
-- Fees
-- Reports
-- School Records
-
----
-
-<!-- ### 🛒 HoodVendor
-
-Multi-vendor e-commerce platform built for Ghana and beyond.
-
-Features:
-
-- Authentication
-- Modern UI
-- Vendor Management
-- Responsive Design
-
----
--->
-### 💻 Itelix Device Store
-
-Modern e-commerce website showcasing responsive web development and UI/UX skills.
-
----
-
-### 🤖 Telix AI *(Private Project)*
-
-An AI-powered platform focused on intelligent software, automation, and productivity.
-
-> Currently in research and development.
-> 
-
-# 📈 GitHub Stats
-
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SamuelNiiOdoiOddoye&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelNiiOdoiOddoye&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=SamuelNiiOdoiOddoye&theme=tokyonight)
-
----
-
-# 🎯 2026 Goals
-
-- ✅ Build 20+ production-ready portfolio projects
-- ✅ Become an AI Software Engineer
-- ✅ Master React & Python
-- ✅ Learn Cloud Engineering
-- ✅ Build Telix AI MVP
-- ✅ Contribute to Open Source
-
----
-
-# 📫 Connect With Me
-
-📧 **Email:** samuel.oddoye@icloud.com
-
-💻 **GitHub:** https://github.com/SamuelNiiOdoiOddoye
-
-💼 **LinkedIn:** https://www.linkedin.com/in/samuel-oddoye-a4520a1b3?utm_source=share_via&utm_content=profile&utm_medium=member_ios
-
-🌐 **Portfolio:** *(Coming Soon)*
-
----
-
-> *"Build software that people love to use."* 🚀
-<!---
-SamuelNiiOdoiOddoye/SamuelNiiOdoiOddoye is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to view your changes.
---->
+Manual QA testing and feedback across selected projects: **[Rowena Serwaah Danquah (@DSRowena)](https://github.com/DSRowena)**. Project-specific contributions are acknowledged in the relevant repositories.
