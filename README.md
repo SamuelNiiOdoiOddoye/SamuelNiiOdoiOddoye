@@ -46,7 +46,7 @@ A frontend practice project exploring responsive e-commerce presentation and use
 
 ## Education
 
-**University of Ghana** — BSc Mathematical Sciences *(studies in progress)*
+**University of Ghana** — BSc Mathematical Sciences 
 
 ## Connect
 
