@@ -43,6 +43,12 @@ A frontend practice project exploring responsive e-commerce presentation, produc
 
 - **Focus:** HTML, CSS, JavaScript, Bootstrap, and responsive interface development.
 
+## GitHub activity
+
+Here's a snapshot of my open-source activity and contributions throughout 2026.
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=SamuelNiiOdoiOddoye&theme=0)](https://git-wrapped.com/profiles/SamuelNiiOdoiOddoye)
+
 ## Professional experience
 
 - **HoodVendor — Software Development Intern** | May 2023–Present  
