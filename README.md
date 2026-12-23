@@ -1,12 +1,25 @@
-# Hi, I'm Samuel Nii Odoi Oddoye 👋
+# Hey, I'm Samuel Nii Odoi Oddoye 👋🏽
 
 **Junior Software Developer | Python & Django | Backend Development | REST APIs | PostgreSQL**
 
-Accra, Ghana · [samuel.oddoye@icloud.com](mailto:samuel.oddoye@icloud.com) · [LinkedIn](https://www.linkedin.com/in/samuel-oddoye-a4520a1b3/) · [GitHub](https://github.com/SamuelNiiOdoiOddoye)
+📍 Accra, Ghana · [Email](mailto:samuel.oddoye@icloud.com) · [LinkedIn](https://www.linkedin.com/in/samuel-oddoye-a4520a1b3/) · [GitHub](https://github.com/SamuelNiiOdoiOddoye)
+
+> I build things, break things (usually by accident), read the error message, Google the error message, then build things again. Welcome to my little corner of GitHub. 😄
 
 I'm a self-taught software developer building practical applications, with a primary focus on Python, Django, backend development, REST APIs, relational databases, and dependable application workflows. My experience comes from hands-on software development, internship and commercial work, independent projects, and hackathon participation.
 
 I enjoy understanding how systems work, turning requirements into maintainable features, investigating issues, and improving software through testing and iteration. I'm currently strengthening my frontend skills while continuing to deepen my backend engineering foundations.
+
+Outside the code editor, I'm curious about AI image/video generation, UI/UX design, product thinking, and how good software makes everyday work easier. I like learning by building — preferably something useful, occasionally something weird.
+
+## A little about how I work
+
+- 🧠 **Curious by default:** I like knowing why something works, not just copying a fix.
+- 🧪 **Test, verify, repeat:** "It works on my machine" is a starting point, not a finish line.
+- 🛠️ **Practical builder:** I enjoy turning real requirements into working features.
+- 🎨 **Developer with a design tab open:** Interested in UI/UX, visual communication, and AI-assisted creative tools.
+- 🌱 **Always learning:** Currently sharpening backend engineering, frontend skills, testing, and cloud fundamentals.
+- ☕ **Debugging philosophy:** Take a breath. Read the traceback. Then take another breath.
 
 ## What I work with
 
@@ -16,6 +29,7 @@ I enjoy understanding how systems work, turning requirements into maintainable f
 - **Testing & delivery:** debugging, manual feature testing, automated testing fundamentals, Git, GitHub, CI workflows
 - **Frontend — developing proficiency:** React, TypeScript, Tailwind CSS, Bootstrap
 - **Additional tools & experience:** Python/Tkinter, Flutter/Dart, Microsoft Excel reporting, Figma, VS Code, Android Studio
+- **Creative & AI tools:** AI image/video generation workflows, UI/UX design exploration
 
 ## Featured projects
 
@@ -43,27 +57,112 @@ A frontend practice project exploring responsive e-commerce presentation, produc
 
 - **Focus:** HTML, CSS, JavaScript, Bootstrap, and responsive interface development.
 
-## GitHub statistics
+## GitHub account statistics
+
+A few dashboards for the numbers, graphs, and occasional reminder that consistency beats heroic one-night coding sessions.
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SamuelNiiOdoiOddoye&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Samuel's GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SamuelNiiOdoiOddoye&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub account statistics" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelNiiOdoiOddoye&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most-used languages across Samuel's public repositories" />
+  <img src="https://github-stats-extended.vercel.app/api?username=SamuelNiiOdoiOddoye&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats Extended" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SamuelNiiOdoiOddoye&theme=tokyonight&hide_border=true" alt="Samuel's GitHub contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelNiiOdoiOddoye&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" alt="Most-used programming languages" />
 </p>
+
+## Programming & development insights
+
+### Profile summary cards
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SamuelNiiOdoiOddoye&theme=tokyo-night&hide_border=true" alt="Samuel's GitHub contribution activity graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SamuelNiiOdoiOddoye&theme=tokyonight" alt="GitHub profile summary" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SamuelNiiOdoiOddoye&theme=tokyonight" alt="Repositories by language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SamuelNiiOdoiOddoye&theme=tokyonight" alt="Most used commit languages" />
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SamuelNiiOdoiOddoye&theme=tokyonight" alt="GitHub summary statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SamuelNiiOdoiOddoye&theme=tokyonight&utcOffset=0" alt="Productive coding time in UTC" />
 </p>
 
-Here's a snapshot of my open-source activity and contributions throughout 2026.
+### Coding time
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=SamuelNiiOdoiOddoye&theme=0)](https://git-wrapped.com/profiles/SamuelNiiOdoiOddoye)
+I'd also like to track time spent coding, languages, editors, and weekly habits with [WakaTime](https://wakatime.com/). The live card will appear here once the WakaTime account and OAuth token are connected; I won't pretend to have coding-hour data before it's actually being tracked.
+
+## Contributions & activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SamuelNiiOdoiOddoye&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SamuelNiiOdoiOddoye&theme=tokyo-night&hide_border=true" alt="Contribution activity graph" />
+</p>
+<p align="center">
+  <img src="https://github-contributor-stats.vercel.app/api?username=SamuelNiiOdoiOddoye&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Top repository contributions" />
+</p>
+
+### Contribution snake
+
+The snake animation needs a GitHub Actions workflow to generate its SVG. Once enabled, it will show the contribution graph in a slightly more dramatic way than a grid of squares probably deserves.
+
+<!-- CONTRIBUTION-SNAKE:START -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SamuelNiiOdoiOddoye/SamuelNiiOdoiOddoye/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
+</p>
+<!-- CONTRIBUTION-SNAKE:END -->
+
+### GitHub trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=SamuelNiiOdoiOddoye&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub profile trophies" />
+</p>
+
+## Social & community stats
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SamuelNiiOdoiOddoye&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" alt="Profile view counter" />
+  <img src="https://img.shields.io/github/followers/SamuelNiiOdoiOddoye?style=for-the-badge&logo=github&label=FOLLOWERS" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/SamuelNiiOdoiOddoye?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&label=STARS" alt="Repository stars" />
+</p>
+
+- [My repositories](https://github.com/SamuelNiiOdoiOddoye?tab=repositories) — experiments, active builds, and things I'm learning from.
+- [My contributions](https://github.com/SamuelNiiOdoiOddoye?tab=overview) — the public activity trail.
+
+## GitHub Metrics
+
+A deeper GitHub dashboard generated by [lowlighter/metrics](https://github.com/lowlighter/metrics), covering profile overview, contribution calendar, languages, activity, habits, achievements, and more.
+
+<p align="center">
+  <img src="./github-metrics.svg" alt="Extended GitHub metrics dashboard" />
+</p>
+
+The Metrics image is generated by a scheduled GitHub Actions workflow. It requires a repository secret named `METRICS_TOKEN`; setup instructions are in [the Metrics documentation](https://github.com/lowlighter/metrics/blob/master/.github/readme/partials/documentation/setup/action.md).
+
+## Music I'm listening to 🎧
+
+When the Spotify connection is configured, this section will show what's playing. Until then, here's the plan: [connect Spotify with Novatorem](https://github.com/novatorem/novatorem). It requires a Spotify Developer app and a refresh token, so no fake "now playing" status from me.
+
+## A tiny daily developer joke corner 🤓
+
+I enjoy a good joke almost as much as I enjoy fixing a bug that I introduced five minutes earlier.
+
+<!-- DAILY-JOKE:START -->
+**Today's joke:** Why do programmers prefer dark mode? Because light attracts bugs. 🐛
+<!-- DAILY-JOKE:END -->
+
+The joke archive is designed to grow daily, with older jokes kept rather than overwritten: **[Browse the joke archive](./JOKES.md)**.
+
+## A thought worth keeping 💡
+
+> "The most effective way to do it, is to do it." — Amelia Earhart
+
+A useful reminder: build a small version, test the assumption, learn from the result, and improve it. Reading is important; shipping and reflecting make the lesson stick.
+
+For a fresh developer thought, I also like this [developer quote card](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight).
 
 ## Professional experience
 
@@ -84,6 +183,14 @@ Here's a snapshot of my open-source activity and contributions throughout 2026.
 - **English:** Native proficiency.
 - **German:** Beginner — currently learning in a classroom setting, with understanding somewhat beyond the introductory level.
 
+## Currently learning & exploring
+
+- Stronger Django architecture, API design, testing, and PostgreSQL.
+- Frontend development with React and TypeScript.
+- Cloud and deployment fundamentals.
+- AI-assisted image/video generation and thoughtful UI/UX design.
+- Better engineering habits: documenting decisions, reviewing code, and building maintainable systems.
+
 ## Connect
 
 - Email: [samuel.oddoye@icloud.com](mailto:samuel.oddoye@icloud.com)
@@ -93,3 +200,15 @@ Here's a snapshot of my open-source activity and contributions throughout 2026.
 ---
 
 Manual QA testing and feedback across selected projects: **[Rowena Serwaah Danquah (@DSRowena)](https://github.com/DSRowena)**. Project-specific contributions are acknowledged in the relevant repositories.
+
+<p align="center">
+  <i>Thanks for stopping by. Have a look around, say hello, or open an issue. I promise the README is friendlier than my first draft of a database schema. 😅</i>
+</p>
+
+<!--
+SETUP NOTES
+- GitHub Metrics: add METRICS_TOKEN as a repository Actions secret and enable the metrics workflow.
+- WakaTime: create an account, track editor activity, obtain a personal OAuth access token, and configure the waka-readme-stats workflow.
+- Spotify: deploy/configure Novatorem with Spotify Client ID, Client Secret, and refresh token; then replace the setup note with the generated widget URL.
+- Daily jokes: .github/workflows/daily-joke.yml appends one joke per UTC day to JOKES.md.
+-->
