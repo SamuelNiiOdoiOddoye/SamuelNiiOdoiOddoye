@@ -2,7 +2,7 @@
 
 **Junior Software Developer | Python & Django | Backend Development | REST APIs | PostgreSQL**
 
-📍 Accra, Ghana · [Email](mailto:samuel.oddoye@icloud.com) · [LinkedIn](https://www.linkedin.com/in/samuel-oddoye-a4520a1b3/) · [GitHub](https://github.com/SamuelNiiOdoiOddoye)
+📍 Accra, Ghana · [Email](mailto:samuel.oddoye@icloud.com) · [LinkedIn](https://www.linkedin.com/in/samuel-oddoye-a4520a1b3/) · [X / Twitter](https://x.com/oddoye_samuel) · [WhatsApp](https://wa.me/nii.odoi.oddoye?s=p) · [GitHub](https://github.com/SamuelNiiOdoiOddoye)
 
 > I build things, break things (usually by accident), read the error message, Google the error message, then build things again. Welcome to my little corner of GitHub. 😄
 
@@ -91,7 +91,7 @@ A few dashboards for the numbers, graphs, and occasional reminder that consisten
 
 ### Coding time
 
-Track coding time, languages, editors, and work patterns with [WakaTime](https://wakatime.com/). This section will populate after the WakaTime editor plugin is tracking activity and the two repository secrets are configured.
+Track coding time, languages, editors, and work patterns with [WakaTime](https://wakatime.com/). The WakaTime VS Code extension is connected and collecting activity. The GitHub Actions integration still needs its WakaTime OAuth token (`WAKATIME_API_KEY`) and GitHub token (`GH_TOKEN`) repository secrets before this section can populate.
 
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
@@ -211,6 +211,8 @@ For a fresh developer thought, I also like this [developer quote card](https://q
 
 - Email: [samuel.oddoye@icloud.com](mailto:samuel.oddoye@icloud.com)
 - LinkedIn: [Samuel Nii Odoi Oddoye](https://www.linkedin.com/in/samuel-oddoye-a4520a1b3/)
+- X / Twitter: [@oddoye_samuel](https://x.com/oddoye_samuel)
+- WhatsApp: [Message me on WhatsApp](https://wa.me/nii.odoi.oddoye?s=p)
 - GitHub: [@SamuelNiiOdoiOddoye](https://github.com/SamuelNiiOdoiOddoye)
 
 ---
