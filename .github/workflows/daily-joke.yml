@@ -41,13 +41,24 @@ jobs:
               archive.write_text(archive_text, encoding="utf-8")
 
           readme_text = readme.read_text(encoding="utf-8")
-          start = "<!-- DAILY-JOKE:START -->"
-          end = "<!-- DAILY-JOKE:END -->"
-          if start in readme_text and end in readme_text:
-              before, remainder = readme_text.split(start, 1)
-              _, after = remainder.split(end, 1)
-              replacement = f"\n**Today's joke ({today}):** {joke} 😄\n"
-              readme.write_text(before + start + replacement + end + after, encoding="utf-8")
+          joke_start = "<!-- DAILY-JOKE:START -->"
+          joke_end = "<!-- DAILY-JOKE:END -->"
+          if joke_start in readme_text and joke_end in readme_text:
+              before, remainder = readme_text.split(joke_start, 1)
+              _, after = remainder.split(joke_end, 1)
+              latest = f"\n**Today's joke ({today}):** {joke} 😄\n"
+              readme_text = before + joke_start + latest + joke_end + after
+
+          archive_start = "<!-- DAILY-JOKE-ARCHIVE:START -->"
+          archive_end = "<!-- DAILY-JOKE-ARCHIVE:END -->"
+          if archive_start in readme_text and archive_end in readme_text:
+              before, remainder = readme_text.split(archive_start, 1)
+              _, after = remainder.split(archive_end, 1)
+              # Keep the expandable profile archive in sync with the full file.
+              entries = archive_text.split("\n", 1)[1].strip()
+              readme_text = before + archive_start + "\n" + entries + "\n" + archive_end + after
+
+          readme.write_text(readme_text, encoding="utf-8")
           PY
 
       - name: Commit joke and archive
