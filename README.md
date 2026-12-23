@@ -91,7 +91,10 @@ A few dashboards for the numbers, graphs, and occasional reminder that consisten
 
 ### Coding time
 
-I'd also like to track time spent coding, languages, editors, and weekly habits with [WakaTime](https://wakatime.com/). The live card will appear here once the WakaTime account and OAuth token are connected; I won't pretend to have coding-hour data before it's actually being tracked.
+Track coding time, languages, editors, and work patterns with [WakaTime](https://wakatime.com/). This section will populate after the WakaTime editor plugin is tracking activity and the two repository secrets are configured.
+
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 ## Contributions & activity
 
