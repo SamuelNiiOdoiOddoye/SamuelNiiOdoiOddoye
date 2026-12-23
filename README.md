@@ -43,7 +43,23 @@ A frontend practice project exploring responsive e-commerce presentation, produc
 
 - **Focus:** HTML, CSS, JavaScript, Bootstrap, and responsive interface development.
 
-## GitHub activity
+## GitHub statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SamuelNiiOdoiOddoye&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true" alt="Samuel's GitHub statistics" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamuelNiiOdoiOddoye&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most-used languages across Samuel's public repositories" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SamuelNiiOdoiOddoye&theme=tokyonight&hide_border=true" alt="Samuel's GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SamuelNiiOdoiOddoye&theme=tokyo-night&hide_border=true" alt="Samuel's GitHub contribution activity graph" />
+</p>
 
 Here's a snapshot of my open-source activity and contributions throughout 2026.
 
