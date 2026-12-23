@@ -20,7 +20,7 @@ jobs:
         run: |
           set -euo pipefail
           TODAY="$(date -u +'%d %B %Y')"
-          JOKE="$(curl --fail --silent --show-error -H 'Accept: application/json' https://icanhazdadjoke.com/ | jq -r '.joke')"
+          JOKE="$(curl --fail --silent --show-error -H 'Accept: application/json' https://v2.jokeapi.dev/joke/Programming?type=single&safe-mode | jq -r '.joke')"
           if [ -z "$JOKE" ] || [ "$JOKE" = "null" ]; then
             echo "The joke service returned an empty joke."
             exit 1
