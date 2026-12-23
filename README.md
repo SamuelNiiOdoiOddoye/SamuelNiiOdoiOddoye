@@ -154,7 +154,20 @@ I enjoy a good joke almost as much as I enjoy fixing a bug that I introduced fiv
 **Today's joke:** Why do programmers prefer dark mode? Because light attracts bugs. 🐛
 <!-- DAILY-JOKE:END -->
 
-The joke archive is designed to grow daily, with older jokes kept rather than overwritten: **[Browse the joke archive](./JOKES.md)**.
+The joke archive grows daily, and old jokes stay put. Open the drawer for the collection so far:
+
+<details>
+<summary>📚 Open the joke archive (all past jokes)</summary>
+
+<!-- DAILY-JOKE-ARCHIVE:START -->
+## 23 December 2026
+
+**Why do programmers prefer dark mode?** Because light attracts bugs. 🐛
+<!-- DAILY-JOKE-ARCHIVE:END -->
+
+</details>
+
+You can also [browse the archive as a standalone file](./JOKES.md).
 
 ## A thought worth keeping 💡
 
