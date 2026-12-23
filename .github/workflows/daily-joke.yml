@@ -1,0 +1,61 @@
+name: Daily developer joke
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  add-daily-joke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Fetch and archive a joke
+        shell: bash
+        run: |
+          set -euo pipefail
+          TODAY="$(date -u +'%d %B %Y')"
+          JOKE="$(curl --fail --silent --show-error -H 'Accept: application/json' https://icanhazdadjoke.com/ | jq -r '.joke')"
+          if [ -z "$JOKE" ] || [ "$JOKE" = "null" ]; then
+            echo "The joke service returned an empty joke."
+            exit 1
+          fi
+          export TODAY JOKE
+          python - <<'PY'
+          import os
+          from pathlib import Path
+
+          today = os.environ["TODAY"]
+          joke = os.environ["JOKE"].strip()
+          archive = Path("JOKES.md")
+          readme = Path("README.md")
+
+          archive_text = archive.read_text(encoding="utf-8") if archive.exists() else "# Daily Developer Joke Archive\n"
+          if joke not in archive_text:
+              archive_text += f"\n## {today}\n\n{joke}\n\n---\n"
+              archive.write_text(archive_text, encoding="utf-8")
+
+          readme_text = readme.read_text(encoding="utf-8")
+          start = "<!-- DAILY-JOKE:START -->"
+          end = "<!-- DAILY-JOKE:END -->"
+          if start in readme_text and end in readme_text:
+              before, remainder = readme_text.split(start, 1)
+              _, after = remainder.split(end, 1)
+              replacement = f"\n**Today's joke ({today}):** {joke} 😄\n"
+              readme.write_text(before + start + replacement + end + after, encoding="utf-8")
+          PY
+
+      - name: Commit joke and archive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md JOKES.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: add daily developer joke"
+            git push
+          fi
