@@ -2,13 +2,13 @@
 
 **Junior Software Developer | Python & Django | Backend Development | REST APIs | PostgreSQL**
 
-📍 Accra, Ghana · [Email](mailto:samuel.oddoye@icloud.com) · [LinkedIn](https://www.linkedin.com/in/samuel-oddoye-a4520a1b3/) · [X / Twitter](https://x.com/oddoye_samuel) · [WhatsApp](https://wa.me/nii.odoi.oddoye?s=p) · [GitHub](https://github.com/SamuelNiiOdoiOddoye)
+📍 Accra, Ghana · [Current CV](https://www.icloud.com/iclouddrive/0afp51I-4HP6hBZlHPk2fm9ww) · [Email](mailto:samuel.oddoye@icloud.com) · [LinkedIn](https://www.linkedin.com/in/samuel-oddoye-a4520a1b3/) · [X / Twitter](https://x.com/oddoye_samuel) · [WhatsApp](https://wa.me/nii.odoi.oddoye?s=p) · [GitHub](https://github.com/SamuelNiiOdoiOddoye)
 
 > I build things, break things (usually by accident), read the error message, Google the error message, then build things again. Welcome to my little corner of GitHub. 😄
 
 I'm a self-taught software developer building practical applications, with a primary focus on Python, Django, backend development, REST APIs, relational databases, and dependable application workflows. My experience comes from hands-on software development, internship and commercial work, independent projects, and hackathon participation.
 
-I enjoy understanding how systems work, turning requirements into maintainable features, investigating issues, and improving software through testing and iteration. I'm currently strengthening my frontend skills while continuing to deepen my backend engineering foundations.
+I enjoy understanding how systems work, turning requirements into maintainable features, investigating issues, and improving software through testing and iteration. I work across backend and web application development: Python/Django and REST APIs are my strongest foundations, while projects such as iTelix Device Store, Gist, and the TSMS web foundation demonstrate responsive interface work with JavaScript, HTML, CSS, React, TypeScript, and Tailwind CSS. I continue to build depth in modern frontend engineering.
 
 Outside the code editor, I'm curious about AI image/video generation, UI/UX design, product thinking, and how good software makes everyday work easier. I like learning by building — preferably something useful, occasionally something weird.
 
@@ -21,15 +21,16 @@ Outside the code editor, I'm curious about AI image/video generation, UI/UX desi
 - 🌱 **Always learning:** Currently sharpening backend engineering, frontend skills, testing, and cloud fundamentals.
 - ☕ **Debugging philosophy:** Take a breath. Read the traceback. Then take another breath.
 
-## What I work with
+## Skills & technologies
 
 - **Programming & web fundamentals:** Python, JavaScript, SQL fundamentals, HTML5, CSS3
 - **Backend development:** Django, Django REST Framework, REST API development and integration, authentication workflows, JSON
 - **Databases:** PostgreSQL, SQLite, relational database concepts
 - **Testing & delivery:** debugging, manual feature testing, automated testing fundamentals, Git, GitHub, CI workflows
-- **Frontend — developing proficiency:** React, TypeScript, Tailwind CSS, Bootstrap
+- **Frontend:** HTML5, CSS3, JavaScript, responsive layouts, Bootstrap; React, TypeScript, and Tailwind CSS (developing proficiency, with project-based experience)
 - **Additional tools & experience:** Python/Tkinter, Flutter/Dart, Microsoft Excel reporting, Figma, VS Code, Android Studio
-- **Creative & AI tools:** AI image/video generation workflows, UI/UX design exploration
+- **Product & design:** Figma, wireframing, prototyping, UI/UX design exploration
+- **AI-related experience:** AI-assisted creative workflows and hackathon exploration; live LLM/API integration is an area I am actively developing
 
 ## Featured projects
 
@@ -37,14 +38,15 @@ Outside the code editor, I'm curious about AI image/video generation, UI/UX desi
 A Django and PostgreSQL project execution and delivery platform designed to structure plans, track tasks and risks, record evidence, and inspect GitHub repositories.
 
 - Live MVP: https://telix-shipshield.onrender.com
-- **Focus:** Django, PostgreSQL, GitHub integration, testing, and delivery workflows.
+- **Focus:** Python, Django, PostgreSQL, GitHub API integration, structured validation, automated testing, and delivery workflows.
+- The current MVP uses deterministic starter plans and validates structured plan data; live LLM-generated planning remains planned.
 
 ### [Telix School Management System (TSMS)](https://github.com/SamuelNiiOdoiOddoye/-TSMS-Telix_School_Management_System_New)
 A school-management project with a Python/Tkinter desktop application for administrative workflows and a separately developed Django/DRF web foundation.
 
 - The desktop application covers areas such as school administration, academic records, attendance, finance, and reporting.
 - The web foundation focuses on school-scoped access, permissions, PostgreSQL-backed data isolation, and versioned APIs; it is still under development.
-- **Focus:** Python, Tkinter, Django, Django REST Framework, PostgreSQL, access control, and testing.
+- **Focus:** Python, Tkinter, Django, Django REST Framework, PostgreSQL, access control, React, TypeScript, Tailwind CSS, frontend testing, and API integration.
 
 ### [Gist](https://github.com/SamuelNiiOdoiOddoye/Gist)
 A Django-powered writing and discussion application focused on sharing short posts and conversations.
